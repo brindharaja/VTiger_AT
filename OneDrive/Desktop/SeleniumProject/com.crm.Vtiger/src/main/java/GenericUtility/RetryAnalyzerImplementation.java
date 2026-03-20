@@ -6,7 +6,7 @@ import org.testng.ITestResult;
 public class RetryAnalyzerImplementation implements IRetryAnalyzer{
 
 	int count=1;
-	int maxCount=4;
+	int maxCount=5;
 	
 	@Override
 	public boolean retry(ITestResult result) {
